@@ -24,7 +24,8 @@ Read the disclaimer in [LICENSE](LICENSE) before use, and back up your data firs
 
 ### Installation
 
-Copy all the files to the root of an HP 150 floppy disk. Then choose one of these:
+Use the install floppy disk below, or copy all the files to the root of an HP 150 floppy
+disk. Then choose one of these:
 
 - **Root of the hard disk, MS-DOS 2.01 and 3.2.** Run INSTALL from P.A.M., from the floppy
   disk to the hard disk. GC then appears in P.A.M.
@@ -33,6 +34,20 @@ Copy all the files to the root of an HP 150 floppy disk. Then choose one of thes
 - **Another directory, MS-DOS 2.01.** Create the directory, copy the files into it, and add
   it to the PATH. Start GC from the MS-DOS prompt: P.A.M. can only start it from the root.
   GC.INI is then read and saved in the directory where GC is started.
+
+### Install floppy disk
+
+The directory [floppy](floppy) holds one install disk in three formats. It works with
+MS-DOS 2.01 and 3.2.
+
+| File | For |
+|---|---|
+| gc08.mfi | MAME |
+| gc08.hfe | HxC and Gotek floppy drive emulators |
+| gc08_scp.zip | SuperCard Pro, to write a real floppy disk |
+
+The disk was tested in MAME. The HFE and SCP files hold the same sectors, but they have not
+been tested on a real HP 150.
 
 ### Main keys
 
@@ -43,6 +58,12 @@ settings to GC.INI. Full key list: f1.
 Archives open like directories; f5 inside one extracts the marked files and directories into
 the other panel, or the whole archive when nothing is marked. On exit, DOS is left in the
 directory of the active panel.
+
+### Known issue
+
+MS-DOS 3.2, GC started from P.A.M.: before you quit GC, make a panel on the hard disk
+active. If the active panel is on a floppy disk without COMMAND.COM, P.A.M. cannot load the
+command processor.
 
 ## GCARC 1.0
 
