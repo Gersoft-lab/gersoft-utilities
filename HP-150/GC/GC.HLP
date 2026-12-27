@@ -1,0 +1,84 @@
+Move
+Up / Down / Prev / Next|by a line / by a page
+Tab|other panel
+Shift+f1 / Shift+f2|drive of the left / of the right panel
+
+Mark
+Insert char|mark or unmark, then move down
+Pad + / Pad - / Pad *|mark all files / unmark all / invert
+
+Files
+f3 / Shift+f3|view (configured / built-in)
+f4 / Shift+f4|edit (configured / built-in)
+f5|copy; in an archive: extract all, or the marked
+f6|rename or move
+f7|make directory
+f8|delete
+
+Command line
+Return|run the line, or enter the directory, run the file
+CTRL+Return|add the current name to the line
+Backspace / ESC|delete a character / clear the line
+Shift+f8|command history
+=
+Tools
+f1 / f2|this help / user menu
+F9 (Clear line) / F10|menus / quit
+Shift+F9|save setup
+Shift+F10|the last menu command again
+Shift+f5 / Shift+f7|directory tree / find file
+CTRL+q / CTRL+l|quick view / info in the other panel
+CTRL+u / CTRL+o|swap panels / panels on or off
+CTRL+b|key bar on or off
+Left / Right|full screen or brief: previous / next column
+Shift+Pad + / -|select / deselect files by a pattern
+
+Editor
+Arrows / Prev, Next|by a character or a line / by a page
+Shift+left / Shift+right|start / end of the line
+Shift+Prev / Shift+Next|start / end of the file
+Backspace / Delete char|delete before / under the cursor
+f2 / f8, ESC, F10|save / quit
+=
+F9 menus
+Left, Right|sort, filter, re-read, drive, quick view, info
+Files|f1 to F10
+Commands|tree, find, history, swap, panels on or off,
+|compare, edit GC.MNU or GC.EXT
+Options|colors, auto menus, path prompt, key bar,
+|full screen, mini status, Insert moves down,
+|clock, editor, optimize, auto save, save setup
+
+Setup files
+GC.INI|panels, sort, filter, viewer=, editor=, options
+GC.EXT|command that Return runs, by extension
+GC.MNU|entries of the user menu (f2), GC.TLS of Tools
+
+GC.INI options
+color=nc2 or bright|half-bright or full-bright texts
+automenu=, pathprompt=|yes or no
+keybar=, fullscreen=|yes or no
+ministatus=, insdown=|yes or no
+clock=, autosave=|yes or no
+optimize=speed or ram|GC stays in memory while a program runs, or not
+=
+More F9 menu items
+Left, Right|Brief: three columns of names; Full
+Files|File attributes of the current or marked files
+|select Group, deselecT group, Invert selection,
+|reStore selection: the marks before the last f5-f8
+Commands|Tools... (GC.TLS), Label disk..., disK cleanup...
+Options|coNfirmations... of f8, f5, f6, F10
+|copY options...: subdirectories, newer files only,
+|empty directories, space, filter (f5, f6, f8)
+
+More GC.INI keys
+lview=, rview=|full or brief
+confirmdelete=|yes or no, and confirmsubdirs=,
+|confirmoverwrite=, confirmexit=
+copysubdirs=, copynewer=|yes or no
+copyempty=, checkspace=|yes or no
+usefilter=|yes or no: opfilter= and opdate= apply
+opfilter=|names, for example *.TXT
+opdate=|files dated from dd-mm-yy
+cleanup=|names that disK cleanup... deletes
