@@ -21,6 +21,20 @@ tunes are not recognizable. They sound right on a real HP 150.
 | KING.TUN | In the Hall of the Mountain King, by Grieg |
 | TOCCATA.TUN | Toccata in D minor, attributed to Bach: the opening |
 
+## Floppy disk
+
+The directory [floppy](floppy) holds one disk in three formats. It works with MS-DOS 2.01
+and 3.2. There is nothing to install: TONE runs from the disk.
+
+| File | For |
+|---|---|
+| tone10.mfi | MAME |
+| tone10.hfe | HxC and Gotek floppy drive emulators |
+| tone10_scp.zip | SuperCard Pro, to write a real floppy disk |
+
+The disk was tested in MAME. The HFE and SCP files hold the same sectors, but they have not
+been tested on a real HP 150.
+
 ## Use
 
 | Command | Effect |
