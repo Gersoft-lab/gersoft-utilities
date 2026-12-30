@@ -1,0 +1,9 @@
+; Ode to Joy (Beethoven, Symphony No. 9), for TONE on the HP 150
+; tone:length, length in eighth notes, 2 when not given
+TEMPO 120
+
+4 4 5 6    6 5 4 2
+0 0 2 4    4:3 2:1 2:4
+
+4 4 5 6    6 5 4 2
+0 0 2 4    2:3 0:1 0:4
